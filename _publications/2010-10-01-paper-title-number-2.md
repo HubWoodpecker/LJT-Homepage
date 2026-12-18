@@ -4,7 +4,7 @@ collection: publications
 category: conferences
 permalink: /publication/2024-in-context-sharpness
 excerpt: 'Authors: Shiqi Chen, Miao Xiong, **Junteng Liu**, Zhengxuan Wu, Teng Xiao, Siyang Gao, Junxian He.'
-date: 2024-01-01
+date: "2024"
 venue: 'ICML 2024'
 ---
 

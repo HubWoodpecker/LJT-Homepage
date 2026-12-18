@@ -4,7 +4,7 @@ collection: publications
 category: preprints
 permalink: /publication/2025-perception-bottleneck
 excerpt: '**Junteng Liu** is the first author. Co-authors: Weihao Zeng, Xiwen Zhang, Yijun Wang, Zifei Shan, Junxian He.'
-date: 2025-01-01
+date: "2025"
 venue: 'arXiv'
 ---
 
