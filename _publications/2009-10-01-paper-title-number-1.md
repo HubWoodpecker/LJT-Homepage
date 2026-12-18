@@ -4,7 +4,7 @@ collection: publications
 category: conferences
 permalink: /publication/2023-ceval
 excerpt: 'Authors: Yuzhen Huang, Yuzhuo Bai, Zhihao Zhu, Junlei Zhang, Jinghan Zhang, Tangjun Su, **Junteng Liu**, Chuancheng Lv, Yikai Zhang, Jiayi Lei, Yao Fu, Maosong Sun, Junxian He.'
-date: "2023"
+date: 2023-01-02
 venue: 'NeurIPS 2023'
 ---
 

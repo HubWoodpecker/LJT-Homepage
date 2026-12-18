@@ -4,7 +4,7 @@ collection: publications
 category: preprints
 permalink: /publication/2025-synlogic
 excerpt: '**Junteng Liu** is the first author. Co-authors: Yuanxiang Fan, Zhuo Jiang, Han Ding, Yongyi Hu, Chi Zhang, Yiqi Shi, Shitong Weng, Aili Chen, Shiqi Chen, Yunan Huang, Mozhi Zhang, Pengyu Zhao, Junjie Yan, Junxian He.'
-date: "2025"
+date: 2025-01-02
 venue: 'arXiv'
 ---
 

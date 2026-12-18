@@ -4,7 +4,7 @@ collection: publications
 category: conferences
 permalink: /publication/2024-universal-truthfulness-hyperplane
 excerpt: '**Junteng Liu** is the first author. Co-authors: Shiqi Chen, Yu Cheng, Junxian He.'
-date: "2024"
+date: 2024-01-02
 venue: 'EMNLP 2024'
 ---
 
